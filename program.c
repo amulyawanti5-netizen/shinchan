@@ -1,0 +1,1 @@
+printf("shinchan is my best friend ")
